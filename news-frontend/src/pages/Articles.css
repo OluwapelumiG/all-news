@@ -1,0 +1,11 @@
+.articles-page {
+  min-height: calc(100vh - 200px);
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 32px;
+}
+

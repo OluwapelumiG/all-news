@@ -1,0 +1,10 @@
+.saved-page {
+  min-height: calc(100vh - 200px);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-gray);
+}
+
